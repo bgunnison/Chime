@@ -1,0 +1,373 @@
+{
+	"vstgui-ui-description": {
+		"version": "1",
+		"variables": {},
+		"bitmaps": {
+			"LogoAnim": {
+				"mulitframe-frames-per-row": "30",
+				"multiframe-num-frames": "30",
+				"multiframe-size": "80, 60",
+				"path": "logo_strip.png"
+			}
+		},
+		"fonts": {
+			"TitleFont": {
+				"bold": "true",
+				"size": "24"
+			},
+			"BodyFont": {
+				"size": "13"
+			}
+		},
+		"colors": {
+			"PanelBackground": "#101821ff",
+			"PanelSurface": "#162431ff",
+			"PanelStroke": "#2c4456ff",
+			"Accent": "#f4c26bff",
+			"TextMain": "#f7f3edff",
+			"TextDim": "#9fb3c1ff"
+		},
+		"gradients": {
+			"CharacterButton": [
+				{
+					"rgba": "#1a2b3aff",
+					"start": "0"
+				},
+				{
+					"rgba": "#111b25ff",
+					"start": "1"
+				}
+			],
+			"CharacterButtonSelected": [
+				{
+					"rgba": "#ffe0a0ff",
+					"start": "0"
+				},
+				{
+					"rgba": "#d79a39ff",
+					"start": "1"
+				}
+			]
+		},
+		"control-tags": {
+			"Param::Decay": "0",
+			"Param::Detune": "1",
+			"Param::Character": "2"
+		},
+		"custom": {
+			"FocusDrawing": {
+				"color": "Accent",
+				"enabled": "true",
+				"width": "1"
+			},
+			"UITemplateController": {
+				"SelectedTemplate": "view"
+			},
+			"VST3Editor": {
+				"Path": "C:\\projects\\ableplugs\\chime\\vst3\\chime.uidesc"
+			},
+			"UIGridController": {
+				"Grids": "1x 1,5x 5,10x 10,12x 12,15x 15"
+			},
+			"UIEditController": {
+				"EditViewScale": "1",
+				"EditorSize": "0, 0, 1678, 837",
+				"SplitViewSize_0_0": "0.8397040690505548354849452152848243713379",
+				"SplitViewSize_0_1": "0.1356350184956843507588786224005161784589",
+				"SplitViewSize_1_0": "0.4839704069050554946507247677800478413701",
+				"SplitViewSize_1_1": "0.5098643649815043366047007111774291843176",
+				"SplitViewSize_2_0": "0.8927294398092967542268638680980075150728",
+				"SplitViewSize_2_1": "0.1042908224076281309411484699012362398207",
+				"TabSwitchValue": "0",
+				"Version": "1"
+			},
+			"UIAttributesController": {},
+			"UIViewCreatorDataSource": {
+				"SelectedRow": "1"
+			}
+		},
+		"templates": {
+			"view": {
+				"attributes": {
+					"background-color": "PanelBackground",
+					"background-color-draw-style": "filled and stroked",
+					"class": "CViewContainer",
+					"mouse-enabled": "true",
+					"opacity": "1",
+					"origin": "0, 0",
+					"size": "360, 268",
+					"transparent": "false",
+					"wants-focus": "false"
+				},
+				"children": {
+					"CViewContainer": {
+						"attributes": {
+							"background-color": "PanelSurface",
+							"background-color-draw-style": "filled and stroked",
+							"class": "CViewContainer",
+							"mouse-enabled": "true",
+							"opacity": "1",
+							"origin": "16, 16",
+							"size": "328, 236",
+							"transparent": "false",
+							"wants-focus": "false"
+						},
+						"children": {
+							"CTextLabel": {
+								"attributes": {
+									"back-color": "PanelSurface",
+									"background-offset": "0, 0",
+									"class": "CTextLabel",
+									"default-value": "0.5",
+									"font": "TitleFont",
+									"font-antialias": "true",
+									"font-color": "TextMain",
+									"frame-color": "PanelSurface",
+									"frame-width": "1",
+									"max-value": "1",
+									"min-value": "0",
+									"mouse-enabled": "true",
+									"opacity": "1",
+									"origin": "104, 8",
+									"round-rect-radius": "8",
+									"shadow-color": "~ RedCColor",
+									"size": "100, 32",
+									"style-3D-in": "false",
+									"style-3D-out": "false",
+									"style-no-draw": "false",
+									"style-no-frame": "false",
+									"style-no-text": "false",
+									"style-round-rect": "true",
+									"style-shadow-text": "false",
+									"text-alignment": "center",
+									"text-inset": "0, 0",
+									"text-rotation": "0",
+									"text-shadow-offset": "1, 1",
+									"title": "CHIME",
+									"transparent": "true",
+									"value-precision": "2",
+									"wants-focus": "false",
+									"wheel-inc-value": "0.1"
+								}
+							},
+							"CTextLabel": {
+								"attributes": {
+									"back-color": "PanelSurface",
+									"background-offset": "0, 0",
+									"class": "CTextLabel",
+									"default-value": "0.5",
+									"font": "BodyFont",
+									"font-antialias": "true",
+									"font-color": "Accent",
+									"frame-color": "PanelSurface",
+									"frame-width": "1",
+									"max-value": "1",
+									"min-value": "0",
+									"mouse-enabled": "true",
+									"opacity": "1",
+									"origin": "114, 58",
+									"round-rect-radius": "6",
+									"shadow-color": "~ RedCColor",
+									"size": "80, 18",
+									"style-3D-in": "false",
+									"style-3D-out": "false",
+									"style-no-draw": "false",
+									"style-no-frame": "true",
+									"style-no-text": "false",
+									"style-round-rect": "false",
+									"style-shadow-text": "false",
+									"text-alignment": "center",
+									"text-inset": "0, 0",
+									"text-rotation": "0",
+									"text-shadow-offset": "1, 1",
+									"title": "DECAY",
+									"transparent": "true",
+									"value-precision": "2",
+									"wants-focus": "false",
+									"wheel-inc-value": "0.1"
+								}
+							},
+							"CSlider": {
+								"attributes": {
+									"bitmap-offset": "0, 0",
+									"class": "CSlider",
+									"control-tag": "Param::Decay",
+									"draw-back": "true",
+									"draw-back-color": "PanelStroke",
+									"draw-frame": "true",
+									"draw-frame-color": "Accent",
+									"draw-value": "true",
+									"draw-value-color": "Accent",
+									"draw-value-from-center": "false",
+									"draw-value-inverted": "false",
+									"frame-width": "1",
+									"handle-offset": "0, 0",
+									"mode": "free click",
+									"opacity": "1",
+									"orientation": "horizontal",
+									"origin": "24, 84",
+									"reverse-orientation": "false",
+									"size": "280, 20",
+									"transparent": "false",
+									"wants-focus": "true",
+									"wheel-inc-value": "0.01",
+									"zoom-factor": "10"
+								}
+							},
+							"CTextLabel": {
+								"attributes": {
+									"back-color": "PanelSurface",
+									"background-offset": "0, 0",
+									"class": "CTextLabel",
+									"default-value": "0.5",
+									"font": "BodyFont",
+									"font-antialias": "true",
+									"font-color": "Accent",
+									"frame-color": "PanelSurface",
+									"frame-width": "1",
+									"max-value": "1",
+									"min-value": "0",
+									"mouse-enabled": "true",
+									"opacity": "1",
+									"origin": "124, 116",
+									"round-rect-radius": "6",
+									"shadow-color": "~ RedCColor",
+									"size": "70, 18",
+									"style-3D-in": "false",
+									"style-3D-out": "false",
+									"style-no-draw": "false",
+									"style-no-frame": "true",
+									"style-no-text": "false",
+									"style-round-rect": "false",
+									"style-shadow-text": "false",
+									"text-alignment": "center",
+									"text-inset": "0, 0",
+									"text-rotation": "0",
+									"text-shadow-offset": "1, 1",
+									"title": "DETUNE",
+									"transparent": "true",
+									"value-precision": "2",
+									"wants-focus": "false",
+									"wheel-inc-value": "0.1"
+								}
+							},
+							"CSlider": {
+								"attributes": {
+									"bitmap-offset": "0, 0",
+									"class": "CSlider",
+									"control-tag": "Param::Detune",
+									"draw-back": "true",
+									"draw-back-color": "PanelStroke",
+									"draw-frame": "true",
+									"draw-frame-color": "Accent",
+									"draw-value": "true",
+									"draw-value-color": "Accent",
+									"draw-value-from-center": "false",
+									"draw-value-inverted": "false",
+									"frame-width": "1",
+									"handle-offset": "0, 0",
+									"mode": "free click",
+									"opacity": "1",
+									"orientation": "horizontal",
+									"origin": "24, 142",
+									"reverse-orientation": "false",
+									"size": "280, 20",
+									"transparent": "false",
+									"wants-focus": "true",
+									"wheel-inc-value": "0.01",
+									"zoom-factor": "10"
+								}
+							},
+							"CTextLabel": {
+								"attributes": {
+									"back-color": "PanelSurface",
+									"background-offset": "0, 0",
+									"class": "CTextLabel",
+									"default-value": "0.5",
+									"font": "BodyFont",
+									"font-antialias": "true",
+									"font-color": "Accent",
+									"frame-color": "PanelSurface",
+									"frame-width": "1",
+									"max-value": "1",
+									"min-value": "0",
+									"mouse-enabled": "true",
+									"opacity": "1",
+									"origin": "104, 174",
+									"round-rect-radius": "6",
+									"shadow-color": "~ RedCColor",
+									"size": "120, 18",
+									"style-3D-in": "false",
+									"style-3D-out": "false",
+									"style-no-draw": "false",
+									"style-no-frame": "true",
+									"style-no-text": "false",
+									"style-round-rect": "false",
+									"style-shadow-text": "false",
+									"text-alignment": "center",
+									"text-inset": "0, 0",
+									"text-rotation": "0",
+									"text-shadow-offset": "1, 1",
+									"title": "CHARACTER",
+									"transparent": "true",
+									"value-precision": "2",
+									"wants-focus": "false",
+									"wheel-inc-value": "0.1"
+								}
+							},
+							"CSegmentButton": {
+								"attributes": {
+									"class": "CSegmentButton",
+									"control-tag": "Param::Character",
+									"default-value": "0",
+									"font": "BodyFont",
+									"frame-color": "Accent",
+									"frame-width": "1",
+									"gradient": "CharacterButton",
+									"gradient-highlighted": "CharacterButtonSelected",
+									"icon-text-margin": "0",
+									"max-value": "1",
+									"min-value": "0",
+									"mouse-enabled": "true",
+									"opacity": "1",
+									"origin": "24, 200",
+									"round-radius": "5",
+									"segment-names": " , , , , , , ",
+									"selection-mode": "Single",
+									"size": "280, 20",
+									"style": "horizontal",
+									"text-alignment": "center",
+									"text-color": "#00000000",
+									"text-color-highlighted": "#00000000",
+									"transparent": "true",
+									"truncate-mode": "tail",
+									"wants-focus": "true",
+									"wheel-inc-value": "0.16667",
+									"zoom-factor": "1"
+								}
+							},
+							"CAutoAnimation": {
+								"attributes": {
+									"animation-time": "80",
+									"bitmap": "LogoAnim",
+									"bitmap-offset": "0, 0",
+									"class": "CAutoAnimation",
+									"default-value": "0.5",
+									"max-value": "30",
+									"min-value": "0",
+									"mouse-enabled": "false",
+									"opacity": "1",
+									"origin": "4, 0",
+									"size": "80, 60",
+									"transparent": "true",
+									"wants-focus": "false",
+									"wheel-inc-value": "0.1"
+								}
+							}
+						}
+					}
+				}
+			}
+		}
+	}
+}
