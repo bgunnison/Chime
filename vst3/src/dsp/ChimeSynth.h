@@ -334,9 +334,13 @@ public:
     }
 
     void noteOn(int pitch, double velocity, int32_t noteId, int16_t channel) {
-        auto& voice = allocateVoice();
-        voice.start(pitch, velocity, noteId, channel, nextSeed(), maxDetuneCents_, characterIndex_);
-        voice.setDecaySeconds(decaySeconds_);
+        auto* voice = allocateVoice();
+        if (!voice) {
+            return;
+        }
+
+        voice->setDecaySeconds(decaySeconds_);
+        voice->start(pitch, velocity, noteId, channel, nextSeed(), maxDetuneCents_, characterIndex_);
     }
 
     void noteOff(int pitch, int32_t noteId, int16_t channel) {
@@ -385,12 +389,13 @@ public:
     }
 
 private:
-    static constexpr size_t kMaxVoices = 12;
+    static constexpr size_t kMaxVoices = 48;
+    static constexpr double kVoiceStealLoudnessLimit = 0.0015;
 
-    ChimeVoice& allocateVoice() {
+    ChimeVoice* allocateVoice() {
         for (auto& voice : voices_) {
             if (!voice.isActive()) {
-                return voice;
+                return &voice;
             }
         }
 
@@ -402,7 +407,8 @@ private:
                 quietest = &voice;
             }
         }
-        return *quietest;
+
+        return quietest->loudness() <= kVoiceStealLoudnessLimit ? quietest : nullptr;
     }
 
     uint32_t nextSeed() {
